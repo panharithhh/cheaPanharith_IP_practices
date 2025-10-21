@@ -239,7 +239,11 @@
       }
 
       restartBtn.addEventListener('click', restartGame)
-
+      document.addEventListener("keydown", function (e) {
+  if (e.key === "r" || e.key === "R") {
+    restartGame();
+  }
+}); 
 function restartGame(){
   init();
   loop(); 
