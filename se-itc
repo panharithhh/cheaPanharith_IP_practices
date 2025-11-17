@@ -1,0 +1,17 @@
+<script>start("/Users/cheapanharith/se-it/se-itc/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow(".vscode",".vscode",1,128,"128 B",1762821700,"11/11/2025, 07:41:40");</script>
+<script>addRow("node_modules","node_modules",1,5952,"5.8 kB",1763364722,"17/11/2025, 14:32:02");</script>
+<script>addRow("public","public",1,96,"96 B",1762821700,"11/11/2025, 07:41:40");</script>
+<script>addRow("src","src",1,224,"224 B",1762825557,"11/11/2025, 08:45:57");</script>
+<script>addRow(".editorconfig",".editorconfig",0,216,"216 B",1762821700,"11/11/2025, 07:41:40");</script>
+<script>addRow(".gitattributes",".gitattributes",0,19,"19 B",1762821700,"11/11/2025, 07:41:40");</script>
+<script>addRow(".gitignore",".gitignore",0,368,"368 B",1762821700,"11/11/2025, 07:41:40");</script>
+<script>addRow(".prettierrc.json",".prettierrc.json",0,120,"120 B",1762821700,"11/11/2025, 07:41:40");</script>
+<script>addRow("eslint.config.js","eslint.config.js",0,691,"691 B",1762821700,"11/11/2025, 07:41:40");</script>
+<script>addRow("index.html","index.html",0,329,"329 B",1762821700,"11/11/2025, 07:41:40");</script>
+<script>addRow("jsconfig.json","jsconfig.json",0,116,"116 B",1762821700,"11/11/2025, 07:41:40");</script>
+<script>addRow("package-lock.json","package-lock.json",0,109313,"107 kB",1763364722,"17/11/2025, 14:32:02");</script>
+<script>addRow("package.json","package.json",0,941,"941 B",1763364722,"17/11/2025, 14:32:02");</script>
+<script>addRow("README.md","README.md",0,1093,"1.1 kB",1762821700,"11/11/2025, 07:41:40");</script>
+<script>addRow("vite.config.js","vite.config.js",0,379,"379 B",1762821700,"11/11/2025, 07:41:40");</script>
